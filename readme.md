@@ -156,5 +156,3 @@ It provides actionable insights for policymakers and educators, helping identify
 - Integrate with BigQuery for large-scale queries.  
 - Apply predictive modeling for performance forecasting.  
 
-## 📜 License  
-This project is licensed under the **MIT License**.
